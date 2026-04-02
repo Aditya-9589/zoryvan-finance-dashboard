@@ -1,0 +1,55 @@
+:root {
+  font-family: "Sora", "Avenir Next", "Segoe UI", sans-serif;
+  color: #334155;
+  background:
+    radial-gradient(circle at top left, rgba(15, 118, 110, 0.12), transparent 28rem),
+    linear-gradient(180deg, #f8faf7 0%, #f3f4ef 48%, #edf2f7 100%);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  --page: rgba(248, 250, 247, 0.9);
+  --panel: rgba(255, 255, 255, 0.76);
+  --panel-muted: rgba(248, 250, 252, 0.92);
+  --border: rgba(148, 163, 184, 0.18);
+  --text-soft: #64748b;
+  --text-strong: #0f172a;
+  --accent: #0f766e;
+  --shadow:
+    0 24px 60px -36px rgba(15, 23, 42, 0.35),
+    0 10px 24px -18px rgba(15, 23, 42, 0.15);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: var(--page);
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button {
+  color: inherit;
+}
+
+a {
+  color: inherit;
+}
+
+#root {
+  min-height: 100vh;
+}
